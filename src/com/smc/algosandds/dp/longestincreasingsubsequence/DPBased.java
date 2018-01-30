@@ -1,4 +1,4 @@
-package com.smc.algosandds.dp;
+package com.smc.algosandds.dp.longestincreasingsubsequence;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -6,7 +6,7 @@ import java.util.List;
 /**
  * @author seshu
  */
-public class LongestIncreasingSubsequence {
+public class DPBased {
 
     private final int[] input;
     private final int n;
@@ -14,7 +14,7 @@ public class LongestIncreasingSubsequence {
     private final Result[] cachedResults;
 
 
-    public LongestIncreasingSubsequence(int[] input) {
+    public DPBased(int[] input) {
         this.input = input;
         this.n = input.length;
 
@@ -24,10 +24,11 @@ public class LongestIncreasingSubsequence {
     public static void main(String[] args) {
         // int[] input = {2, 5, 1, 8, 3};
         // int[] input = {2, 4, 3, 5, 1, 7, 6, 9, 8};
-        int[] input = {10, 22, 9, 33, 21, 50, 41, 60};
+        // int[] input = {10, 22, 9, 33, 21, 50, 41, 60};
+        int[] input = {3, 4, -1, 5, 8, 2, 3, 12, 7, 9, 10};
 
 
-        LongestIncreasingSubsequence lis = new LongestIncreasingSubsequence(input);
+        DPBased lis = new DPBased(input);
         lis.run();
     }
 
