@@ -5,7 +5,7 @@ import java.util.*;
 /**
  * @author seshu
  */
-public class Kruskals {
+public class KruskalsAlgo {
 
     public static final int MAX = Integer.MAX_VALUE;
     private int numRows;
@@ -18,7 +18,7 @@ public class Kruskals {
     private final Map<Integer, Set> map = new HashMap<>();
 
     public static void main(String[] args) {
-        Kruskals algo = new Kruskals();
+        KruskalsAlgo algo = new KruskalsAlgo();
 
         int[][] adjMatrix = {
                 {
