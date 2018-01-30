@@ -1,4 +1,4 @@
-package com.smc.algosandds.sortingsandsearchings;
+package com.smc.algosandds.sortingsandsearchings.sortedsets;
 
 /**
  * @author seshu
