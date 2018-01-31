@@ -1,4 +1,4 @@
-package com.smc.algosandds.interviewproblems.firstnondupechar;
+package com.smc.algosandds.strings.firstnondupechar;
 
 import java.util.HashMap;
 import java.util.Map.Entry;

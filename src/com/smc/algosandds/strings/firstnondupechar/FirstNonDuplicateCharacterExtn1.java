@@ -1,4 +1,4 @@
-package com.smc.algosandds.interviewproblems.firstnondupechar;
+package com.smc.algosandds.strings.firstnondupechar;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -23,14 +23,15 @@ public class FirstNonDuplicateCharacterExtn1 {
 	}
 	
 	private static String getLongestSubstring(String string) {
-		 final Map<Character, AtomicInteger> map = new HashMap<>();
-		  final char[] inputArray = string.toCharArray();
-		   
-		  for (final char cur: inputArray) {
-		    if (!map.containsKey(cur))
-		      map.put(cur, new AtomicInteger(0));
-		     
-		    map.get(cur).getAndIncrement();
+		Map<Character, AtomicInteger> map = new HashMap<>();
+		char[] inputArray = string.toCharArray();
+
+		for (char cur : inputArray) {
+			if (!map.containsKey(cur)) {
+				map.put(cur, new AtomicInteger(0));
+			}
+
+			map.get(cur).getAndIncrement();
 		  }
 		   
 		  return getLongest(inputArray, map);

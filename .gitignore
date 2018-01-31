@@ -4,4 +4,4 @@ out
 .settings
 *.iml
 .project
-.idea/*
+.idea/workspace.xml
